@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/CompositeDP2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/CompositeDP2/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/DecorativeDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/DecorativeDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/FlyweightDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/FlyweightDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InterpreterDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InterpreterDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MediatorDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MediatorDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MementoDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MementoDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MessaginBridgeDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/MessaginBridgeDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/PrototypeDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/PrototypeDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/RestaurantMenuCompositeDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/RestaurantMenuCompositeDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SmartWatches_BuilderDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SmartWatches_BuilderDP/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/VisitorDP/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/VisitorDP/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

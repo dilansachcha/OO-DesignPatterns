@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="FlyweightDP" />
+        <module name="VisitorDP" />
+        <module name="MessaginBridgeDP" />
+        <module name="SmartWatches_BuilderDP" />
+        <module name="RestaurantMenuCompositeDP" />
+        <module name="MementoDP" />
+        <module name="CompositeDP2" />
+        <module name="MediatorDP" />
+        <module name="PrototypeDP" />
+        <module name="DecorativeDP" />
+        <module name="InterpreterDP" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
